@@ -1,1 +1,1 @@
-{"name":"Bill Reimbursement","short_name":"Bill App","start_url":"./Bijli-Pani-Reimbursement.html","scope":"./","display":"standalone","background_color":"#eff4f8","theme_color":"#175b91","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{"name":"Bijli Bill Reimbursement","short_name":"Bijli Bill","start_url":"./","scope":"./","display":"standalone","background_color":"#eff4f8","theme_color":"#175b91","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
